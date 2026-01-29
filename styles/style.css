@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: white;
+}
+
+.container {
+    background: #c6c6c6;
+    border-radius: 20px;
+    display: flex;
+    position: absolute;
+    height: 60%;
+    width: 70%;
+    top: 10%;
+    left: 15%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.sidebar {
+    width: 150px;
+    background-color: #3d6186;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    text-align: center;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 60px;
+    border: 2px solid white;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.sidebar ul li a:hover {
+    padding: 2px;
+}
+
+.main {
+    flex-grow: 1;
+    background-color: white;
+    padding: 20px;
+    overflow-y: auto;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+#content h1 {
+    padding: 10px;
+    font-size: 32px;
+    color: #3d6186;
+}
+
+#content p {
+    font-size: 18px;
+    color: #7f8c8d;
+}
+
+.list {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+    border: 2px solid rgb(172, 172, 172);
+    font-size: 16px;
+    margin: 0;
+}
+
+.list td {
+    border-top: 2px solid rgb(172, 172, 172);
+    border-bottom: 2px solid rgb(172, 172, 172);
+    border-right: 2px solid rgb(172, 172, 172);
+}
+
+.list textarea {
+    resize: none;
+    border: none;
+    width: 100%;
+    text-align: center;
+}
+
+#search {
+    width: 150px;
+    height: 25px;
+    font-size: 15px;
+    color: #3d6186;
+}
+
+#find {
+    color: white;
+    width: 70px;
+    height: 25px;
+    font-size: 15px;
+    background: #3d6186;
+    border: none;
+    position: relative;
+    left: 10px;
+}
+
+#searchbox {
+    padding: 10px;
+}
+
+#addbox th {
+    text-align: right;
+    color: #3d6186;
+    font-size: 18px;
+}
+
+#addbox {
+    border-spacing: 20px;
+    position: relative;
+    right: 6%;
+}
+
+#addbox textarea {
+    resize: none;
+}
+
+#ok {
+    background: #3d6186;
+    color: white;
+    border: none;
+    width: 120px;
+    height: 30px;
+    font-size: 15px;
+    font-weight: 550;
+    margin-left: 40px;
+}
+
+#search2 {
+    width: 150px;
+    height: 25px;
+    font-size: 15px;
+    color: #3d6186;
+}
+
+#confirm {
+    background: #3d6186;
+    color: white;
+    border: none;
+    width: 120px;
+    height: 30px;
+    font-size: 15px;
+    font-weight: 550;
+    margin-left: 40px;
+}
+
+#editbox th {
+    text-align: right;
+    color: #3d6186;
+    font-size: 18px;
+}
+
+#editbox {
+    border-spacing: 20px;
+    position: relative;
+    right: 6%;
+}
+
+#editbox textarea {
+    resize: none;
+}
+
+#deletebox {
+    padding: 10px;
+}
+
+#search3 {
+    width: 150px;
+    height: 25px;
+    font-size: 15px;
+    color: #3d6186;
+}
+
+#delete {
+    background: #3d6186;
+    color: white;
+    border: none;
+    width: 120px;
+    height: 30px;
+    font-size: 15px;
+    font-weight: 550;
+    margin-left: 40px;
+}
